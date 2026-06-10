@@ -215,11 +215,14 @@ Results are saved to `tensorgate_ABLATION_FAIR_results_<timestamp>.txt`.
 
 ```bibtex
 @inproceedings{dewage2026tensorgate,
-  title={Hybrid Neural-Classical Correction for Frozen Time Series Foundation Models: 
-         A Comprehensive Ablation Study on High-Frequency Stock Prediction},
-  author={Dewage, Kasun and De Silva, Suranadi and Mondal, Shankhadeep},
-  booktitle={Proceedings of IEEE},
-  year={2026}
+  title     = {Hybrid Neural-Classical Correction for Frozen Time Series Foundation Models: 
+               A Comprehensive Ablation Study on High-Frequency Stock Prediction},
+  author    = {Dewage, Kasun and De Silva, Suranadi and Mondal, Shankhadeep},
+  booktitle = {Proceedings of the International Joint Conference on Neural Networks (IJCNN)},
+  year      = {2026},
+  address   = {Maastricht, The Netherlands},
+  publisher = {IEEE},
+  note      = {To appear}
 }
 ```
 
