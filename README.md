@@ -204,6 +204,8 @@ Results are saved to `tensorgate_ABLATION_FAIR_results_<timestamp>.txt`.
 | **Prediction Horizon** | Opening hour 9:30–10:30 AM (60 bars) |
 | **Split** | 186 train / 40 val / 40 test days (chronological, no shuffle) |
 
+You can download the dataset from releases page
+
 ### Data Leakage Prevention
 
 1. **Strict temporal separation** — inputs use only pre-9:30 AM data; targets are 9:30–10:30 AM only
