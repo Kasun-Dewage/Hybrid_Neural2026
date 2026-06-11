@@ -155,8 +155,7 @@ GatedLinear+RF achieves **best overall performance** with **9× fewer neural par
 ```
 tensorgate-fm/
 ├── tensorgate_ablation.py      # Main ablation study script (all 12 model variants)
-├── data/
-│   └── data.csv                # 1-min bar data: 2M+ rows, 10 tickers
+├── data.csv                    # 1-min bar data: 2M+ rows, 10 tickers
 ├── results/
 │   └── tensorgate_ABLATION_FAIR_results_*.txt
 ├── paper/
