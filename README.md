@@ -204,7 +204,8 @@ Results are saved to `tensorgate_ABLATION_FAIR_results_<timestamp>.txt`.
 | **Prediction Horizon** | Opening hour 9:30–10:30 AM (60 bars) |
 | **Split** | 186 train / 40 val / 40 test days (chronological, no shuffle) |
 
-You can download the dataset from releases page
+Download `data.csv` (118 MB) from the [latest release](https://github.com/Kasun-Dewage/Hybrid_Neural2026/releases/latest/download/data.csv).
+
 
 ### Data Leakage Prevention
 
@@ -216,16 +217,9 @@ You can download the dataset from releases page
 ## 📖 Citation
 
 ```bibtex
-@inproceedings{dewage2026tensorgate,
-  title     = {Hybrid Neural-Classical Correction for Frozen Time Series Foundation Models: 
-               A Comprehensive Ablation Study on High-Frequency Stock Prediction},
-  author    = {Dewage, Kasun and De Silva, Suranadi and Mondal, Shankhadeep},
-  booktitle = {Proceedings of the International Joint Conference on Neural Networks (IJCNN)},
-  year      = {2026},
-  address   = {Maastricht, The Netherlands},
-  publisher = {IEEE},
+
   note      = {To appear}
-}
+
 ```
 
 ## 📬 Contact
