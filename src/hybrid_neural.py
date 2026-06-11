@@ -1593,7 +1593,7 @@ def main():
     output_filename = f"tensorgate_ABLATION_FAIR_results_{timestamp}.txt"
     OUTPUT_FILE = open(output_filename, "w")
 
-      try:
+   try:
 #        dual_print("=" * 100)
 #        dual_print("TENSORGATE-FM - ABLATION STUDY (FAIR DATA ACCESS)")
 #        dual_print("=" * 100)
