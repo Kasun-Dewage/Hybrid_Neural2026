@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ TensorGate-FM
+# ⚡ Hybrid Neural-Classical Correction
 
 ### Hybrid Neural-Classical Correction for Frozen Time Series Foundation Models
 
